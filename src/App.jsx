@@ -71,6 +71,7 @@ function Modal({p,onClose,saved,toggle}){
         {p.flow.length>0&&<div className="flow mono">{p.flow.map(f=><div key={f}>{f}</div>)}</div>}
         <div className="row">
           {p.link&&<a className="btn b1" href={p.link} target="_blank" rel="noopener noreferrer">{p.linkLabel} ↗</a>}
+          {p.link2&&<a className="btn b1" href={p.link2} target="_blank" rel="noopener noreferrer">{p.link2Label||'Link'} ↗</a>}
           <button className="btn b2" onClick={()=>toggle(p.id)}>{saved?'★ Saved':'☆ Save project'}</button>
         </div>
       </div>

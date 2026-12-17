@@ -52,7 +52,7 @@ function Skills(){
   useEffect(()=>{const id=setTimeout(()=>setOn(true),300);return()=>clearTimeout(id)},[])
   return SKILLS.map(([n,w],k)=>(
     <div className="sk" key={n}>
-      <div><span>{n}</span>{k===0&&<a className="mini-btn" href="https://github.com/ashishbishnoi/DSA-in-CPP" target="_blank" rel="noopener noreferrer">View DSA Repo ↗</a>}</div>
+      <div><span>{n}</span>{k===0}</div>
       <div className="t"><i style={{width:on?w+'%':0}}/></div>
     </div>))
 }
